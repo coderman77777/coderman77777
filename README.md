@@ -46,6 +46,7 @@ I am currently working on:
 ## [Madden AI GM](https://github.com/coderman77777/Madden-AI-GM)
 * [Day 1 - Coding an AI GM (scuffed mic)](https://www.youtube.com/live/81_Pmk1T0ds?si=KNKYOAw0-ByWRawq)
 * [Day 3 - Coding an AI GM (continued)](https://www.youtube.com/live/om1NS0kcFNU?si=YJjZ_mvhOda047gN)
+* [Day 4 - Coding an AI GM](https://www.youtube.com/live/dHdfpOcxlKQ?si=S-mvHNx6BNtGZ174)
 
 
 ## [Misc. Sports Stats](https://github.com/coderman77777/Misc-Sports-Stats)
