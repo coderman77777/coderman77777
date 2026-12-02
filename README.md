@@ -18,10 +18,20 @@ I am currently working on:
 
 
 
+## ⬜ Stream Activity Graph (December 2026)
+*Legend: 🟩 Streamed | ⬜ Missed / Off | 🟨 Double Stream*
+| | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Wk 1** | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Wk 2** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Wk 3** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Wk 4** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Wk 5** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+
+
 
 ## ⬜ Stream Activity Graph (November 2026)
 *Legend: 🟩 Streamed | ⬜ Missed / Off | 🟨 Double Stream*
-
 | | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Wk 1** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
