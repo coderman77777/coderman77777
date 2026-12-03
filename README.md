@@ -22,7 +22,7 @@ I am currently working on:
 *Legend: 🟩 Streamed | ⬜ Missed / Off | 🟨 Double Stream*
 | | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Wk 1** | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
+| **Wk 1** | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | **Wk 2** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Wk 3** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | **Wk 4** | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -48,6 +48,7 @@ I am currently working on:
 * [Day 3 - Coding an AI GM (continued)](https://www.youtube.com/live/om1NS0kcFNU?si=YJjZ_mvhOda047gN)
 * [Day 4 - Coding an AI GM](https://www.youtube.com/live/dHdfpOcxlKQ?si=S-mvHNx6BNtGZ174)
 * [Day 5 - Coding an AI GM](https://www.youtube.com/live/ZNCFB6mzgnM?si=ThJ0_xQZFwKLvphY)
+* [Day 6 - Coding an AI GM](https://youtube.com/live/PgHF-nhU78s)
 
 
 ## [Misc. Sports Stats](https://github.com/coderman77777/Misc-Sports-Stats)
